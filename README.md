@@ -8,7 +8,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://github.com/Dhanushkumar04/Dhanushkumar04/blob/main/Profile.jpg" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Dhanushkumar04&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
