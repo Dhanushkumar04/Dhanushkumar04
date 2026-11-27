@@ -32,9 +32,6 @@
 
 ## 🤝 Connect With Me
 
-
-## 🤝 Connect With Me
-
 <p align="left">
 
   <a href="https://dhanushkumar-cyan.vercel.app/" target="_blank">
@@ -43,10 +40,6 @@
 
   <a href="https://www.linkedin.com/in/dhanush-kumar-s-9b4632275/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="https://github.com/Dhanushkumar04" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
   <a href="mailto:dkdhanush1970@gmail.com">
@@ -99,7 +92,13 @@
 ## 🛠️ IDEs & Tools I Use
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=vscode,pycharm,jupyter,git,github,figma,postman,vercel" />
+  <img src="https://skillicons.dev/icons?i=vscode,pycharm,git,github,figma,postman,vercel" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
 </p>
 
 ---
@@ -107,8 +106,6 @@
 <!-- ================= PROJECTS ================= -->
 
 ## 🚀 Featured Projects
-
-<h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
   A collection of projects across Data Analytics,
@@ -242,22 +239,6 @@ Explore my other repositories covering Data Analytics, AI/ML, Full Stack Develop
   src="https://github-readme-stats.vercel.app/api?username=Dhanushkumar04&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="180em"
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhanushkumar04&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Dhanushkumar04&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dhanushkumar04/Dhanushkumar04/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 </p>
 
 ---
